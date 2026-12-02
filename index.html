@@ -3,22 +3,25 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nage Club — Aide et support</title>
-<meta name="description" content="Aide et support de l'application Nage Club : démarrage, données et vie privée, suppression de compte, contact du support.">
+<title>Nage Club — La charge et la forme de vos nageurs, en un coup d'œil</title>
+<meta name="description" content="Nage Club, l'application des clubs de natation : séances en blocs, présences, charge d'entraînement prescrite et ressentie, questionnaire quotidien de 60 secondes. Offres, aide et support.">
 <link rel="canonical" href="https://artek60744.github.io/nage-club-support/">
-<meta name="theme-color" content="#00327D" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#01387B" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#0A1A33" media="(prefers-color-scheme: dark)">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Nage Club">
-<meta property="og:title" content="Nage Club — Aide et support">
-<meta property="og:description" content="Aide et support de l'application Nage Club : démarrage, données et vie privée, suppression de compte, contact du support.">
+<meta property="og:title" content="Nage Club — La charge et la forme de vos nageurs, en un coup d'œil">
+<meta property="og:description" content="Nage Club, l'application des clubs de natation : séances en blocs, présences, charge d'entraînement prescrite et ressentie, questionnaire quotidien de 60 secondes. Offres, aide et support.">
 <meta property="og:url" content="https://artek60744.github.io/nage-club-support/">
 <meta property="og:image" content="https://artek60744.github.io/nage-club-support/assets/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Logo Nage Club : un nageur blanc et un tracé de pouls sur fond bleu nuit">
+<meta property="og:image:alt" content="Nage Club : « La charge et la forme de vos nageurs, en un coup d'œil. » À droite, l'écran d'une séance dans l'application.">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nage Club — La charge et la forme de vos nageurs, en un coup d'œil">
+<meta name="twitter:description" content="Nage Club, l'application des clubs de natation : séances en blocs, présences, charge d'entraînement prescrite et ressentie, questionnaire quotidien de 60 secondes. Offres, aide et support.">
+<meta name="twitter:image" content="https://artek60744.github.io/nage-club-support/assets/og.png">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,11 +34,11 @@
 <a class="skip" href="#contenu">Aller au contenu</a>
 <header class="site-header">
 <div class="wrap">
-<a class="brand" href="index.html"><img src="assets/logo.png" width="36" height="36" alt=""><span>Nage Club<span class="brand-sub"> · Support</span></span></a>
+<a class="brand" href="index.html"><img src="assets/logo.png" width="36" height="36" alt=""><span>Nage Club</span></a>
 <nav class="nav" aria-label="Navigation principale">
 <details>
 <summary>Menu</summary>
-<ul class="nav-list"><li><a href="faq.html">FAQ</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="index.html#contact">Contact</a></li></ul>
+<ul class="nav-list"><li><a href="#fonctionnalites">Fonctionnalités</a></li><li><a href="#offres">Offres</a></li><li><a href="#support">Support</a></li><li class="nav-cta"><a class="btn btn-small" href="mailto:bart.lecon60@gmail.com?subject=Nage%20Club">Nous écrire</a></li></ul>
 </details>
 </nav>
 </div>
@@ -45,43 +48,186 @@
 <section class="hero" aria-labelledby="titre">
 <div class="wrap hero-grid">
 <div class="hero-text">
-<p class="eyebrow">Centre d'aide</p>
-<h1 id="titre">Aide et support <span class="h1-brand">Nage Club</span></h1>
-<p class="hero-lede">Nage Club aide un club de natation à planifier ses séances, à suivre la présence et la charge d'entraînement de ses nageurs, et à repérer les signes de fatigue grâce à un questionnaire quotidien.</p>
+<p class="eyebrow">Application pour clubs de natation</p>
+<h1 id="titre"><span class="h1-brand">Nage Club</span><span class="sr-only"> : </span>La charge et la forme de vos nageurs, en un coup d'œil.</h1>
+<p class="hero-lede">Nage Club réunit les séances, les présences et la charge d'entraînement d'un club de natation. Chaque jour, un questionnaire de 60 secondes dit comment la séance a été vécue : l'entraîneur compare ce qu'il a prescrit à ce que ses nageurs ont ressenti.</p>
 <div class="hero-actions">
-<a class="btn btn-hero" href="#probleme">J'ai un problème</a>
-<a class="btn btn-outline" href="faq.html">Consulter la FAQ</a>
+<a class="btn btn-hero" href="#offres">Voir les offres</a>
+<a class="btn btn-outline" href="#support">J'ai besoin d'aide</a>
 </div>
+<p class="hero-note">Pour les entraîneurs, les nageurs et leurs parents.</p>
 </div>
-<figure class="load-chart">
-<p class="load-chart-title" aria-hidden="true">Semaine d'entraînement</p>
-<svg viewBox="0 0 336 176" role="img" aria-labelledby="schema-titre" focusable="false">
-<title id="schema-titre">Schéma : charge prescrite et charge réalisée, jour par jour, sur une semaine</title>
-<g class="lc-grid"><line x1="0" y1="40" x2="336" y2="40"/><line x1="0" y1="80" x2="336" y2="80"/><line x1="0" y1="120" x2="336" y2="120"/></g>
-<g class="lc-plan">
-<rect x="10" y="78" width="28" height="70"/><rect x="58" y="53" width="28" height="95"/><rect x="106" y="98" width="28" height="50"/><rect x="154" y="48" width="28" height="100"/><rect x="202" y="88" width="28" height="60"/><rect x="250" y="63" width="28" height="85"/>
-</g>
-<g class="lc-done">
-<rect x="17" y="84" width="14" height="64"/><rect x="65" y="56" width="14" height="92"/><rect x="113" y="100" width="14" height="48"/><rect x="161" y="36" width="14" height="112"/><rect x="209" y="78" width="14" height="70"/><rect x="257" y="52" width="14" height="96"/>
-</g>
-<line class="lc-base" x1="0" y1="148.5" x2="336" y2="148.5"/>
-<line class="lc-rest" x1="302" y1="144" x2="322" y2="144"/>
-<g class="lc-days"><text x="24" y="168">L</text><text x="72" y="168">M</text><text x="120" y="168">M</text><text x="168" y="168">J</text><text x="216" y="168">V</text><text x="264" y="168">S</text><text x="312" y="168">D</text></g>
-</svg>
-<figcaption>
-<span class="lc-key lc-key-plan">Charge prescrite</span>
-<span class="lc-key lc-key-done">Charge réalisée</span>
-<span class="lc-note">Schéma illustratif, sans données réelles : l'application rapporte la charge réalisée à la charge prescrite.</span>
-</figcaption>
-</figure>
+<div class="hero-visual">
+<div class="fan">
+<div class="shot fan-left"><img src="assets/captures/02-seances-coach.png" width="860" height="1864" decoding="async" alt="Liste des séances de l'entraîneur : filtres Toutes, À venir, À pointer, À clôturer, puis les séances classées par semaine avec l'heure, la durée, la distance et le statut."></div>
+<div class="shot fan-main"><img src="assets/captures/03-editeur-seance.png" width="860" height="1864" fetchpriority="high" alt="Une séance côté entraîneur : 6 100 mètres nagés, 10 675 de charge prescrite, répartition aérobie léger 45 %, aérobie modéré 35 %, seuil 20 %, un contenu en trois blocs et une présence de 8 sur 8."></div>
+<div class="shot fan-right"><img src="assets/captures/05-competitions.png" width="860" height="1864" decoding="async" alt="Écran Compétitions : une compétition à venir dans 12 jours, trois compétitions passées avec le nombre de temps saisis, et le bouton Nouvelle compétition."></div>
+</div>
+<p class="fan-note">Captures réelles de l'application, données de démonstration.</p>
+</div>
 </div>
 <div class="lane-rope" aria-hidden="true"></div>
 </section>
 
-<div class="wrap paths">
-<section class="path path-help" id="probleme" aria-labelledby="titre-probleme">
-<p class="path-kicker">Besoin d'aide</p>
-<h2 id="titre-probleme">J'ai un problème</h2>
+<section class="section" id="fonctionnalites" aria-labelledby="titre-fonctions">
+<div class="wrap">
+<div class="section-head">
+<p class="kicker">Ce que ça change</p>
+<h2 id="titre-fonctions">Ce qui a été prescrit, et ce qui a été vécu.</h2>
+<p>Une séance écrite au tableau ne dit pas comment elle a été encaissée. Nage Club met les deux côte à côte, nageur par nageur.</p>
+</div>
+<ol class="lanes" aria-label="Quatre fonctions principales">
+<li class="lane">
+<p class="lane-num" aria-hidden="true">01</p>
+<h3>Charge prescrite, charge ressentie</h3>
+<p>Chaque séance porte une charge prescrite, calculée à partir de ses distances et de ses zones d'intensité. Elle est confrontée à la charge ressentie, tirée de l'effort que déclare le nageur.</p>
+<figure>
+<div class="shot"><img src="assets/captures/03-editeur-seance.png" width="860" height="1864" loading="lazy" decoding="async" alt="Bandeau « Total de la séance » : 6 100 mètres nagés et 10 675 de charge prescrite, avec la barre de répartition entre aérobie léger, aérobie modéré et seuil ; en dessous, les trois blocs de la séance et la présence."></div>
+<figcaption>La charge prescrite d'une séance, côté entraîneur.</figcaption>
+</figure>
+</li>
+<li class="lane">
+<p class="lane-num" aria-hidden="true">02</p>
+<h3>Un questionnaire de 60 secondes</h3>
+<p>Chaque jour, le nageur répond en sept étapes : effort, sommeil, douleurs, bien-être. Ces réponses ne sont recueillies qu'avec un consentement explicite, révocable à tout moment.</p>
+<figure>
+<div class="shot"><img src="assets/captures/09-questionnaire-nageur.png" width="860" height="1864" loading="lazy" decoding="async" alt="Questionnaire du nageur, étape 1 sur 7 : « Comment était l'effort aujourd'hui ? », un curseur de 0 (repos complet) à 10 (maximal) et le bouton « Je n'ai pas nagé aujourd'hui »."></div>
+<figcaption>La première des sept étapes, côté nageur.</figcaption>
+</figure>
+</li>
+<li class="lane">
+<p class="lane-num" aria-hidden="true">03</p>
+<h3>Les feux de vigilance du groupe</h3>
+<p>ACWR (la charge récente rapportée à la charge habituelle) et monotonie donnent à chaque nageur un signal vert, orange ou rouge. L'accueil de l'entraîneur fait remonter ceux à regarder aujourd'hui : une aide à la décision, pas un diagnostic.</p>
+<figure>
+<div class="shot"><img src="assets/captures/01-accueil-coach.png" width="860" height="1864" loading="lazy" decoding="async" alt="Accueil de l'entraîneur pour le groupe Élite : 8 nageurs encadrés, 1 séance à finaliser, la séance du jour avec 8 pointés sur 8, puis la carte « À regarder aujourd'hui », qui indique aucun nageur en risque élevé ni en vigilance."></div>
+<figcaption>L'accueil de l'entraîneur, un jour sans alerte.</figcaption>
+</figure>
+</li>
+<li class="lane">
+<p class="lane-num" aria-hidden="true">04</p>
+<h3>Des séances construites en blocs</h3>
+<p>L'entraîneur compose la séance bloc par bloc : une nage, une zone, une distance. Le nageur la retrouve dans son espace, avec le total et la répartition par zone.</p>
+<figure>
+<div class="shot"><img src="assets/captures/10-seance-lecture-nageur.png" width="860" height="1864" loading="lazy" decoding="async" alt="La séance « Élite seuil progressif » vue par le nageur : 6 100 m en 90 minutes, la répartition par zone, puis trois blocs — Z1 2 745 m crawl, Z2 2 135 m crawl, Z3 1 220 m papillon."></div>
+<figcaption>La même séance, vue par le nageur.</figcaption>
+</figure>
+</li>
+</ol>
+
+<div class="also">
+<h3 class="kicker">Aussi dans l'application</h3>
+<dl class="also-list">
+<div><dt>Présences et pointage</dt><dd>Chaque séance se pointe nageur par nageur, absences comprises.</dd></div>
+<div><dt>Analyses</dt><dd>Par semaine, par mois, par année, et sur 7 jours glissants.</dd></div>
+<div><dt>Compétitions</dt><dd>Programme, inscriptions, réunions, relais et résultats.</dd></div>
+<div><dt>Import de résultats</dt><dd>Le club dépose lui-même son fichier de résultats, au format LENEX. L'application ne va rien chercher ailleurs.</dd></div>
+<div><dt>Vos données</dt><dd>Consentement santé versionné, export de ses données et suppression de compte depuis l'application.</dd></div>
+<div><dt>Visites guidées</dt><dd>Des visites guidées expliquent les écrans, dans l'application.</dd></div>
+</dl>
+</div>
+</div>
+</section>
+
+<section class="section band" id="espaces" aria-labelledby="titre-espaces">
+<div class="wrap">
+<div class="section-head">
+<p class="kicker">Trois espaces</p>
+<h2 id="titre-espaces">Chacun voit ce qui le concerne, pas plus.</h2>
+<p>Un compte s'ouvre en créant un club, ou en rejoignant un club existant sur validation d'un de ses encadrants.</p>
+</div>
+<div class="spaces">
+<figure class="spaces-fig">
+<div class="shot"><img src="assets/captures/00-connexion.png" width="860" height="1864" loading="lazy" decoding="async" alt="Écran de connexion de Nage Club : le logo, la phrase « La charge et la forme de vos nageurs, en un coup d'œil. », les champs adresse e-mail et mot de passe, et le bouton « Continuer avec Google »."></div>
+<figcaption>Une seule connexion, un espace par rôle.</figcaption>
+</figure>
+<div>
+<ul class="roles">
+<li class="role">
+<h3>Entraîneur</h3>
+<p>Construit les séances, pointe les présences, suit la charge et repère les nageurs à surveiller.</p>
+<p class="role-scope">Voit les nageurs des groupes qu'il encadre, et seulement ceux-là.</p>
+</li>
+<li class="role">
+<h3>Nageur</h3>
+<p>Retrouve sa séance et répond au questionnaire en 60 secondes.</p>
+<p class="role-scope">Voit ses propres données.</p>
+</li>
+<li class="role">
+<h3>Parent</h3>
+<p>Consulte la présence et l'historique de son enfant. Plusieurs enfants peuvent être rattachés au même compte.</p>
+<p class="role-scope">Voit les données de son enfant mineur, et rien d'autre.</p>
+</li>
+</ul>
+<p class="spaces-more">Ces cloisons sont appliquées par la base de données elle-même, à chaque requête. <a href="confidentialite.html#qui-voit">Qui voit quoi</a> · <a href="faq.html#demarrage">Questions de démarrage</a></p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="section" id="offres" aria-labelledby="titre-offres">
+<div class="wrap">
+<div class="section-head">
+<p class="kicker">Offres</p>
+<h2 id="titre-offres">Une offre par taille de club.</h2>
+<p>Facturation à la saison sportive. L'accès parents est inclus dans toutes les offres.</p>
+</div>
+<ul class="offers">
+<li class="offer">
+<h3>Découverte</h3>
+<p class="offer-price">0 €</p>
+<ul>
+<li>1 groupe</li>
+<li>20 nageurs</li>
+<li>1 entraîneur</li>
+<li>Accès parents</li>
+</ul>
+<a class="btn btn-ghost" href="mailto:bart.lecon60@gmail.com?subject=Nage%20Club%20-%20offre%20D%C3%A9couverte">Nous écrire<span class="sr-only"> au sujet de l'offre Découverte</span></a>
+</li>
+<li class="offer">
+<h3>Club</h3>
+<p class="offer-price">390 € <small>/ saison</small></p>
+<ul>
+<li>60 nageurs</li>
+<li>3 entraîneurs</li>
+<li>Accès parents</li>
+</ul>
+<a class="btn btn-ghost" href="mailto:bart.lecon60@gmail.com?subject=Nage%20Club%20-%20offre%20Club">Nous écrire<span class="sr-only"> au sujet de l'offre Club</span></a>
+</li>
+<li class="offer">
+<h3>Club+</h3>
+<p class="offer-price">690 € <small>/ saison</small></p>
+<ul>
+<li>150 nageurs</li>
+<li>Entraîneurs illimités</li>
+<li>Accès parents</li>
+</ul>
+<a class="btn btn-ghost" href="mailto:bart.lecon60@gmail.com?subject=Nage%20Club%20-%20offre%20Club%2B">Nous écrire<span class="sr-only"> au sujet de l'offre Club+</span></a>
+</li>
+<li class="offer">
+<h3>Structure</h3>
+<p class="offer-price">Sur devis</p>
+<ul>
+<li>Comité, pôle, groupement de clubs</li>
+<li>Accès parents</li>
+</ul>
+<a class="btn btn-ghost" href="mailto:bart.lecon60@gmail.com?subject=Nage%20Club%20-%20offre%20Structure">Demander un devis</a>
+</li>
+</ul>
+<p class="offers-note">Aucun achat ne se fait sur ce site : pour choisir une offre ou poser une question, <span class="nw">écrivez-nous</span>. Les nombres de nageurs et d'entraîneurs sont les limites de chaque offre.</p>
+</div>
+</section>
+
+<section class="section band" id="support" aria-labelledby="titre-support">
+<div class="wrap">
+<div class="section-head">
+<p class="kicker">Support</p>
+<h2 id="titre-support">Un problème, une question ?</h2>
+<p>Les demandes les plus courantes ont leur réponse ici. Sinon, <span class="nw">écrivez-nous</span> : nous répondons sous 48 h ouvrées.</p>
+</div>
+<div class="support-grid">
+<div id="probleme">
+<h3>J'ai un problème</h3>
 <ul class="task-list">
 <li><a href="faq.html#q-email"><span>Je ne reçois pas l'e-mail de création de compte ou de réinitialisation</span></a></li>
 <li><a href="faq.html#q-consentement"><span>Retirer mon consentement au suivi de santé</span></a></li>
@@ -89,24 +235,18 @@
 <li><a href="supprimer-compte.html"><span>Supprimer mon compte</span></a></li>
 <li><a href="#contact"><span>Écrire au support <small>réponse sous 48 h ouvrées</small></span></a></li>
 </ul>
-</section>
-
-<section class="path path-discover" aria-labelledby="titre-decouvrir">
-<p class="path-kicker">Premiers pas</p>
-<h2 id="titre-decouvrir">Je découvre Nage Club</h2>
-<p>Un compte s'ouvre en créant un club, ou en rejoignant un club existant sur validation d'un de ses encadrants. Trois espaces :</p>
-<dl class="roles">
-<div><dt>Entraîneur</dt><dd>voit les nageurs des groupes qu'il encadre</dd></div>
-<div><dt>Nageur</dt><dd>voit ses propres données</dd></div>
-<div><dt>Parent</dt><dd>voit les données de son enfant mineur</dd></div>
-</dl>
-<p class="path-links"><a href="faq.html#demarrage">Questions de démarrage</a> <a href="confidentialite.html">Politique de confidentialité</a></p>
-</section>
+</div>
+<div id="questions">
+<h3>Questions fréquentes</h3>
+<details class="q"><summary>Comment créer un compte ou rejoindre un club ?</summary><div class="a"><p>Un compte s'ouvre soit en créant un club, soit en rejoignant un club existant, sur validation d'un de ses encadrants. Le service s'adresse aux clubs : il n'y a pas d'inscription individuelle sans club.</p><p>Pour rejoindre un club, demandez à son entraîneur ou à son administrateur de valider votre arrivée.</p></div></details>
+<details class="q"><summary>Qui peut voir mes données ?</summary><div class="a"><p>L'entraîneur voit les nageurs des groupes qu'il encadre, et seulement ceux-là. Le parent voit les données de son enfant mineur, et rien d'autre. Le nageur voit ses propres données, et l'administrateur du club voit les nageurs de son club.</p><p>Ces cloisons sont appliquées par la base de données elle-même, à chaque requête, et pas seulement par l'interface. Une donnée qu'un compte n'a pas le droit de lire ne lui est pas envoyée.</p></div></details>
+<details class="q"><summary>Comment supprimer mon compte ?</summary><div class="a"><p>Depuis l'application. Vos rôles, vos liens familiaux et, si vous gérez votre propre suivi, vos données de santé sont alors effacés immédiatement ; la fermeture définitive de votre identifiant de connexion est ensuite finalisée par un administrateur.</p><p>Le détail des deux chemins possibles est sur la page <a href="supprimer-compte.html">Supprimer mon compte</a>.</p></div></details>
+<p class="support-more"><a href="faq.html">Toute la FAQ : 18 questions, classées par rubrique</a></p>
+</div>
 </div>
 
-<section class="facts" aria-labelledby="titre-facts">
-<div class="wrap">
-<h2 id="titre-facts" class="facts-title">Vos données de santé, en trois repères</h2>
+<div class="facts">
+<h3 class="kicker">Vos données de santé, en trois repères</h3>
 <ul class="facts-list">
 <li><strong class="fact-figure">Art. 9</strong><span>Le questionnaire de santé ne s'ouvre que par un consentement explicite et distinct, révocable à tout moment.</span></li>
 <li><strong class="fact-figure">3 saisons</strong><span>Durée de conservation par défaut (la saison en cours et les deux précédentes), puis suppression automatique chaque nuit.</span></li>
@@ -114,36 +254,20 @@
 </ul>
 <p class="facts-more"><a href="confidentialite.html">Lire la politique de confidentialité</a></p>
 </div>
-</section>
-
-<section class="section" id="questions" aria-labelledby="titre-questions">
-<div class="wrap split">
-<div class="split-head">
-<h2 id="titre-questions">Les questions les plus fréquentes</h2>
-<p>Six questions courantes. La FAQ en compte 18, classées par rubrique.</p>
-<p><a class="btn btn-ghost" href="faq.html">Toute la FAQ</a></p>
-</div>
-<div class="split-body">
-<details class="q"><summary>Comment créer un compte ou rejoindre un club ?</summary><div class="a"><p>Un compte s'ouvre soit en créant un club, soit en rejoignant un club existant, sur validation d'un de ses encadrants. Le service s'adresse aux clubs : il n'y a pas d'inscription individuelle sans club.</p><p>Pour rejoindre un club, demandez à son entraîneur ou à son administrateur de valider votre arrivée.</p></div></details>
-<details class="q"><summary>Qui peut voir mes données ?</summary><div class="a"><p>L'entraîneur voit les nageurs des groupes qu'il encadre, et seulement ceux-là. Le parent voit les données de son enfant mineur, et rien d'autre. Le nageur voit ses propres données, et l'administrateur du club voit les nageurs de son club.</p><p>Ces cloisons sont appliquées par la base de données elle-même, à chaque requête, et pas seulement par l'interface. Une donnée qu'un compte n'a pas le droit de lire ne lui est pas envoyée.</p></div></details>
-<details class="q"><summary>Mon enfant mineur peut-il avoir un compte ?</summary><div class="a"><p>Oui. Les questions sur sa santé ne lui sont posées qu'après l'autorisation d'un titulaire de l'autorité parentale, donnée depuis un compte parent rattaché ou sur le formulaire d'inscription du club. Aucun entraîneur ne peut consentir à la place d'un parent.</p><p>Le jour de ses 18 ans, le nageur reprend la main : l'accès de ses parents à ses données se ferme automatiquement, et ne se rouvre que s'il l'autorise lui-même.</p></div></details>
-<details class="q"><summary>Comment retirer mon consentement ?</summary><div class="a"><p>Depuis votre profil dans l'application. Le retrait supprime immédiatement l'ensemble des questionnaires et des indicateurs déjà collectés, et pas seulement ceux à venir. Pour un mineur, le consentement se retire aussi en le disant au club.</p><p>Vous continuez à vous entraîner normalement : seul le suivi de santé s'arrête.</p></div></details>
-<details class="q"><summary>Comment obtenir une copie de mes données ?</summary><div class="a"><p>Depuis votre profil, l'application produit un export complet et lisible par machine : identité, e-mail du compte, rôles, liens familiaux, appartenances de groupe, séances et charges d'entraînement, questionnaires et indicateurs. Un compte parent peut aussi exporter les données de son enfant.</p></div></details>
-<details class="q"><summary>Comment supprimer mon compte ?</summary><div class="a"><p>Depuis l'application. Vos rôles, vos liens familiaux et, si vous gérez votre propre suivi, vos données de santé sont alors effacés immédiatement ; la fermeture définitive de votre identifiant de connexion est ensuite finalisée par un administrateur.</p><p>Le détail des deux chemins possibles est sur la page <a href="supprimer-compte.html">Supprimer mon compte</a>.</p></div></details>
-</div>
 </div>
 </section>
 
-<section class="contact" id="contact" aria-labelledby="titre-contact">
-<div class="wrap split">
-<div class="split-head">
+<section class="contact on-navy" id="contact" aria-labelledby="titre-contact">
+<div class="wrap contact-grid">
+<div>
+<p class="eyebrow">Contact</p>
 <h2 id="titre-contact">Contacter le support</h2>
-<p>Écrivez-nous pour un problème de compte, une question sur vos données ou une demande de suppression. Nous répondons sous 48 h ouvrées.</p>
+<p class="contact-lede">Écrivez-nous pour un problème de compte, une question sur vos données, une offre ou une demande de suppression. Nous répondons sous 48 h ouvrées.</p>
 </div>
-<div class="split-body contact-box">
-<p class="mail-line"><a class="mail" id="mail-link" href="mailto:bart.lecon60@gmail.com?subject=Support%20Nage%20Club">bart.lecon60@gmail.com</a><span id="copy-slot"></span></p>
-<p><a class="btn" href="mailto:bart.lecon60@gmail.com?subject=Support%20Nage%20Club">Écrire au support</a></p>
-<p class="contact-note">Pour une demande qui concerne vos données, indiquez le nom de votre club et l'adresse du compte concerné. N'envoyez jamais votre mot de passe ni de donnée de santé par e-mail.</p>
+<div class="contact-box">
+<p class="mail-line"><a class="mail" id="mail-link" href="mailto:bart.lecon60@gmail.com?subject=Support%20Nage%20Club">bart.lecon60@gmail.com</a></p>
+<p class="contact-actions"><a class="btn btn-hero" href="mailto:bart.lecon60@gmail.com?subject=Support%20Nage%20Club">Écrire au support</a><span id="copy-slot"></span></p>
+<p class="contact-note">Pour une demande qui concerne vos données, indiquez le nom de votre club et l'adresse du compte concerné. N'envoyez jamais votre mot de passe ni de donnée de santé par e-mail. Pour fermer un compte, voir <a href="supprimer-compte.html">Supprimer mon compte</a>.</p>
 </div>
 </div>
 </section>
@@ -153,13 +277,14 @@
 <div class="wrap footer-grid">
 <div class="footer-id">
 <p class="footer-brand"><img src="assets/logo.png" width="28" height="28" alt="">Nage Club</p>
+<p>Éditeur : Charles Andrade, éditeur individuel, France.</p>
 <p>Support : <a href="mailto:bart.lecon60@gmail.com?subject=Support%20Nage%20Club">bart.lecon60@gmail.com</a><br>Réponse sous 48 h ouvrées.</p>
 </div>
-<nav aria-label="Pied de page"><ul><li><a href="index.html">Support</a></li><li><a href="faq.html">FAQ</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="cgu.html">CGU</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="supprimer-compte.html">Supprimer mon compte</a></li></ul></nav>
+<nav aria-label="Pied de page"><ul><li><a href="index.html">Accueil</a></li><li><a href="faq.html">FAQ</a></li><li><a href="confidentialite.html">Confidentialité</a></li><li><a href="cgu.html">CGU</a></li><li><a href="mentions-legales.html">Mentions légales</a></li><li><a href="supprimer-compte.html">Suppression de compte</a></li></ul></nav>
 </div>
 <div class="wrap footer-legal">
 <p>© 2026 Charles Andrade · Nage Club</p>
-<p>Le moteur de calcul de charge d'entraînement s'appelle AquaPulse.</p>
+<p>Captures de démonstration — données fictives. Le moteur de calcul s'appelle AquaPulse.</p>
 </div>
 </footer>
 </body>

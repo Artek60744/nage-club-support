@@ -1,13 +1,13 @@
-# Site de support Nage Club
+# Site public Nage Club — présentation et support
 
-Site statique public servant d'**URL de support** et d'**URL de politique de confidentialité** pour la
-fiche App Store de l'application Nage Club (`fr.nageclub.app`).
+Site statique public : présentation de l'application, **URL de support** et **URL de politique de
+confidentialité** pour la fiche App Store de l'application Nage Club (`fr.nageclub.app`).
 
 Publié par GitHub Pages : https://artek60744.github.io/nage-club-support/
 
 | Page | Rôle |
 |---|---|
-| `index.html` | Page de support (URL à déclarer dans App Store Connect) |
+| `index.html` | Présentation, offres et support (URL de support à déclarer dans App Store Connect ; ancre `#contact`) |
 | `faq.html` | 18 questions fréquentes |
 | `confidentialite.html` | Politique de confidentialité (URL à déclarer dans App Store Connect) |
 | `cgu.html` | Conditions générales d'utilisation |
@@ -17,5 +17,8 @@ Publié par GitHub Pages : https://artek60744.github.io/nage-club-support/
 Aucune dépendance, aucun build : les fichiers HTML/CSS sont servis tels quels. Tous les liens sont
 relatifs, le site fonctionne sous son sous-chemin GitHub Pages.
 
-Contenu juridique dérivé de `/home/coucou/aquapulse/docs/legal/` (version 2026-11).
+Les captures de `assets/captures/` sont des copies d'écran réelles de l'application, avec des données de
+démonstration. La grille d'offres n'est publiée qu'ici, jamais dans l'application.
+
+Contenu juridique dérivé de `docs/legal/` du dépôt de l'application (version 2026-11) : ne pas le réécrire ici.
 Éditeur : Charles Andrade, éditeur individuel — contact : bart.lecon60@gmail.com.

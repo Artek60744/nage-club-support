@@ -26,6 +26,10 @@
     document.addEventListener("click", function (e) {
       if (nav.open && narrow() && !nav.contains(e.target)) { nav.open = false; }
     });
+    // Un lien du menu mène souvent à une ancre de la même page : le menu se referme derrière lui.
+    nav.addEventListener("click", function (e) {
+      if (narrow() && e.target.closest && e.target.closest("a")) { nav.open = false; }
+    });
   }
 
   // Une question ciblée par l'adresse (faq.html#q-email) s'ouvre d'elle-même.
